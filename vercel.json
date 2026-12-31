@@ -2,7 +2,18 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
   "crons": [
-    { "path": "/api/internal/worker", "schedule": "*/5 * * * *" },
-    { "path": "/api/internal/mail-worker", "schedule": "*/5 * * * *" }
-  ]
+    {
+      "path": "/api/internal/worker",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/internal/mail-worker",
+      "schedule": "*/5 * * * *"
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "aura/opsec04c-final-todoku-20261231": false
+    }
+  }
 }
